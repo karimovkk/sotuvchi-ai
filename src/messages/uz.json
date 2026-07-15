@@ -1,0 +1,154 @@
+{
+  "landing": {
+    "meta": {
+      "title": "Sotuvchi AI — Sun'iy Intellektli Savdo Tizimi",
+      "description": "Telegram va Instagramda mijozlar bilan muloqot qiluvchi, buyurtmalarni rasmiylashtiruvchi va savdoni 2x gacha oshiruvchi aqlli AI sotuvchi yordamchisi."
+    },
+    "nav": {
+      "features": "Imkoniyatlar",
+      "how_it_works": "Qanday ishlaydi?",
+      "integrations": "Integratsiyalar",
+      "pricing": "Tariflar",
+      "faq": "Savollar",
+      "login": "Tizimga kirish",
+      "register": "Bepul boshlash"
+    },
+    "hero": {
+      "badge": "Yangi avlod AI savdo yordamchisi ⚡",
+      "title_gradient": "Mijozlar bilan muloqot va savdoni",
+      "title_main": "Sun'iy Intellektga ishonib topshiring",
+      "subtitle": "Sotuvchi AI Telegram, Instagram va saytingizdagi mijozlar savollariga soniyalar ichida javob beradi, buyurtma oladi va mahsulotlaringizni 24/7 rejimda sotadi.",
+      "cta_primary": "Bepul sinab ko'rish",
+      "cta_secondary": "Demoni ko'rish",
+      "trust_text": "Hech qanday kredit karta talab qilinmaydi. 14 kunlik bepul sinov davri.",
+      "stat_accuracy": "98% To'g'ri Javoblar",
+      "stat_speed": "< 3s Javob Berish",
+      "stat_sales": "+45% Savdo O'sishi"
+    },
+    "features": {
+      "heading": "Sotuvchi AI sizga qanday yordam beradi?",
+      "subheading": "Sotuv jarayonlarini avtomatlashtirish, mijozlar oqimini ushlab qolish va savdolarni bir vaqtning o'zida oshirish uchun barcha zarur vositalar.",
+      "items": {
+        "ai_replies": {
+          "title": "Aqlli va Tabiiy Muloqot",
+          "description": "Mijozlar bilan xuddi professional sotuvchidek, inson tilida va do'stona muloqot qiladi. Har qanday savollarga mahsulot bazasidan kelib chiqib javob beradi."
+        },
+        "leads": {
+          "title": "Lidlarni Avtomat Saralash",
+          "description": "Mijozlarning qiziqishlarini aniqlaydi, telefon raqamlari va kontaktlarini yig'adi, va ularni tayyor xaridorlar toifasiga ajratadi."
+        },
+        "orders": {
+          "title": "To'g'ridan-to'g'ri Buyurtma Olish",
+          "description": "Mijoz xohlagan mahsulot, uning o'lchami, rangi va yetkazib berish manzilini aniqlab, buyurtmani avtomatik tizimga rasmiylashtiradi."
+        },
+        "multichannel": {
+          "title": "Ko'p Kanallilik (Omnichannel)",
+          "description": "Telegram, Instagram Direct, Facebook Messenger va veb-saytingizdagi chatlarni yagona panelda birlashtirib, barchasiga birdek xizmat ko'rsatadi."
+        },
+        "analytics": {
+          "title": "Chuqur Savdo Tahlillari",
+          "description": "Qaysi mahsulotlar ko'proq so'ralayotgani, mijozlar e'tirozlari va konversiyalar haqida batafsil tahliliy ma'lumotlar beradi."
+        },
+        "instant_setup": {
+          "title": "Tez va Oson Sozlash",
+          "description": "Murakkab kodlashlarsiz, mahsulotlaringiz haqidagi ma'lumotlar yoki Excel faylni yuklash orqali aqlli yordamchini 10 daqiqada ishga tushiring."
+        }
+      }
+    },
+    "how": {
+      "heading": "Tizim qanday ishlaydi?",
+      "subheading": "Sotuvchi AI-ni sozlash va ishga tushirish juda oddiy va bor-yo'g'i 3 bosqichdan iborat.",
+      "step1": {
+        "title": "Ma'lumotlarni yuklang",
+        "description": "Mahsulotlaringiz, narxlar va tez-tez so'raladigan savollar ro'yxatini yuklang (PDF, Word, Excel yoki veb-sayt havolasi ko'rinishida)."
+      },
+      "step2": {
+        "title": "AI-ni test qiling va sozlang",
+        "description": "Tizim ichidagi chat orqali AI yordamchingizga savollar berib uni sinab ko'ring, muloqot ohangini (do'stona, rasmiy) tanlang."
+      },
+      "step3": {
+        "title": "Kanallarni ulang",
+        "description": "Yagona bosqich bilan o'z Telegram botingiz, Instagram sahifangiz yoki veb-saytingizga integratsiya qiling va avtomatik savdoni boshlang."
+      }
+    },
+    "integrations": {
+      "heading": "Ommabop platformalar bilan integratsiya",
+      "subheading": "Mijozlaringiz qayerda bo'lsa, Sotuvchi AI o'sha yerda. Sevimli ijtimoiy tarmoqlaringiz va tizimlaringiz bilan oson bog'lanish."
+    },
+    "pricing": {
+      "heading": "Har qanday biznes uchun mos tariflar",
+      "subheading": "Yashirin to'lovlarsiz shaffof narxlar. Biznesingiz o'sishi bilan mos tarifni tanlang.",
+      "monthly": "Oylik",
+      "yearly": "Yillik",
+      "discount": "20% tejash",
+      "starter": "Boshlang'ich",
+      "pro": "Professional",
+      "enterprise": "Korporativ",
+      "most_popular": "Eng mashhur",
+      "currency": "so'm",
+      "per_month": "oyiga",
+      "cta": "Tarifni tanlash",
+      "features": {
+        "telegram": "Telegram integratsiyasi",
+        "instagram": "Instagram integratsiyasi",
+        "web_chat": "Veb-sayt chat vidjeti",
+        "ai_limit_starter": "Oyiga 1,000 ta AI suhbatlari",
+        "ai_limit_pro": "Oyiga 10,000 ta AI suhbatlari",
+        "ai_limit_enterprise": "Cheksiz AI suhbatlari",
+        "analytics": "Asosiy tahlillar paneli",
+        "adv_analytics": "Kengaytirilgan real vaqtda tahlillar",
+        "crm": "CRM integratsiyalari (AmoCRM, Bitrix24)",
+        "support_standard": "Email orqali yordam",
+        "support_priority": "24/7 Shaxsiy menejer yordami",
+        "fine_tune": "AI muloqot ohangini shaxsiylashtirish"
+      }
+    },
+    "testimonials": {
+      "heading": "Mijozlarimiz nima deydi?",
+      "subheading": "Sotuvchi AI yordamida o'z savdolarini oshirgan va mijozlar muloqotini avtomatlashtirgan tadbirkorlar tajribasi.",
+      "item1": {
+        "name": "Anvar Alimov",
+        "role": "Moda kiyimlari do'koni asoschisi",
+        "quote": "Sotuvchi AI-ni Instagram va Telegramimizga ulaganimizdan so'ng, tunda keladigan mijozlarning 85 foizini xaridorga aylantirdik. Ilgari javob yozguncha mijozlar ketib qolar edi!"
+      },
+      "item2": {
+        "name": "Madina Rahimova",
+        "role": "Kosmetika brendi marketing direktori",
+        "quote": "Ajoyib tizim! Savollarimiz juda ko'p va bir xil edi. Hozir AI barcha mahsulot tavsiflari va foydalanish usullarini mijozlarga bexato tushuntirmoqda. Menejerlarimiz yuklamasi 70% ga kamaydi."
+      },
+      "item3": {
+        "name": "Diyorbek Baxtiyorov",
+        "role": "Elektronika onlayn do'koni rahbari",
+        "quote": "Tizim 10 daqiqada sozlanganiga ishonmadim. Excel'dagi mahsulot jadvalimizni yukladik, tamom. AI har qanday mahsulot bor-yo'qligi va narxini aniq aytyapti. Juda qulay!"
+      }
+    },
+    "faq": {
+      "heading": "Tez-tez so'raladigan savollar",
+      "subheading": "Sotuvchi AI haqida batafsilroq ma'lumot olishingiz uchun eng muhim savollarga javoblar.",
+      "q1": "Sotuvchi AI qanday ishlaydi va u inson o'rnini bosa oladimi?",
+      "a1": "Sotuvchi AI siz taqdim etgan mahsulotlar va xizmatlar haqidagi ma'lumotlar bazasini o'rganadi. Mijoz savol berganda, u xuddi professional menejer kabi aqlli va muloyim javob beradi. Tizim odatiy savollarni to'liq avtomatlashtiradi, murakkab holatlarda esa suhbatni inson-operatorga yo'naltira oladi.",
+      "q2": "AI-ni o'rgatish uchun qanday ma'lumotlar kerak bo'ladi?",
+      "a2": "Juda oddiy! Mahsulotlaringiz nomlari, narxlari, tavsiflari va tez-tez beriladigan savollar yozilgan Excel, Word, PDF fayllarni yoki shunchaki saytingiz havolasini yuklasangiz kifoya. Sun'iy intellekt barcha ma'lumotlarni o'zi tahlil qilib o'rganadi.",
+      "q3": "Bizning CRM tizimimiz bilan ishlaydimi?",
+      "a3": "Ha, albatta. Sotuvchi AI AmoCRM, Bitrix24 va boshqa mashhur CRM tizimlari, shuningdek, Google Sheets bilan to'g'ridan-to'g'ri integratsiya qilina oladi. Har bir yangi buyurtma va mijoz ma'lumotlari avtomatik ravishda CRM'ingizga yuboriladi.",
+      "q4": "Bepul sinab ko'rish imkoniyati bormi?",
+      "a4": "Ha! Har bir yangi foydalanuvchiga tizim imkoniyatlarini to'liq sinab ko'rish uchun 14 kunlik bepul sinov muddati taqdim etiladi. Hech qanday kredit karta kiritish talab qilinmaydi."
+    },
+    "cta": {
+      "heading": "Biznesingizni yangi bosqichga olib chiqing",
+      "subheading": "Bugunoq Sotuvchi AI yordamchisiga ega bo'ling va birorta ham mijozning xabarini javobsiz qoldirmang.",
+      "button": "Hozir bepul boshlang",
+      "secondary": "Biz bilan bog'lanish",
+      "guarantee": "Hech qanday to'lovsiz 14 kun sinab ko'ring."
+    },
+    "footer": {
+      "description": "Telegram va Instagramda savdo jarayonlarini avtomatlashtirish, mijozlar bilan aloqalarni yaxshilash va daromadlarni oshirish uchun eng mukammal sun'iy intellekt tizimi.",
+      "product": "Mahsulot",
+      "company": "Kompaniya",
+      "resources": "Resurslar",
+      "rights": "© 2026 Sotuvchi AI. Barcha huquqlar himoyalangan.",
+      "privacy": "Maxfiylik siyosati",
+      "terms": "Foydalanish shartlari"
+    }
+  }
+}

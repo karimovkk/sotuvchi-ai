@@ -1,0 +1,6 @@
+{
+  "name": "Sotuvchi AI",
+  "description": "Sun'iy intellektga asoslangan savdo yordamchisi. Telegram va Instagram mijozlari bilan avtomatlashtirilgan muloqot, buyurtmalarni boshqarish va savdoni oshirish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,154 @@
+{
+  "landing": {
+    "meta": {
+      "title": "Sotuvchi AI — AI-Powered Sales System",
+      "description": "An intelligent AI sales assistant that chats with clients, processes orders, and increases sales up to 2x on Telegram and Instagram."
+    },
+    "nav": {
+      "features": "Features",
+      "how_it_works": "How It Works",
+      "integrations": "Integrations",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "login": "Login",
+      "register": "Start Free"
+    },
+    "hero": {
+      "badge": "Next-Gen AI Sales Assistant ⚡",
+      "title_gradient": "Entrust Customer Communication",
+      "title_main": "To Artificial Intelligence",
+      "subtitle": "Sotuvchi AI instantly responds to customer inquiries on Telegram, Instagram, and your website, takes orders, and sells your products 24/7.",
+      "cta_primary": "Try For Free",
+      "cta_secondary": "View Demo",
+      "trust_text": "No credit card required. 14-day free trial.",
+      "stat_accuracy": "98% Response Accuracy",
+      "stat_speed": "< 3s Response Time",
+      "stat_sales": "+45% Sales Growth"
+    },
+    "features": {
+      "heading": "How does Sotuvchi AI help you?",
+      "subheading": "All the necessary tools to automate your sales, retain customers, and scale your business without increasing headcount.",
+      "items": {
+        "ai_replies": {
+          "title": "Smart & Natural Conversations",
+          "description": "Communicates with customers like a professional salesperson in a natural and friendly tone. Answers questions based on your product knowledge base."
+        },
+        "leads": {
+          "title": "Automated Lead Qualification",
+          "description": "Identifies customer intent, collects phone numbers and contact details, and automatically segments them into ready-to-buy categories."
+        },
+        "orders": {
+          "title": "Direct Order Processing",
+          "description": "Determines the requested product, size, color, and delivery address, automatically creating orders directly in your system."
+        },
+        "multichannel": {
+          "title": "Omnichannel Support",
+          "description": "Unifies chats from Telegram, Instagram Direct, Facebook Messenger, and website widget into a single dashboard for effortless management."
+        },
+        "analytics": {
+          "title": "Deep Sales Analytics",
+          "description": "Provides detailed visual reports on most-requested products, frequent customer objections, and conversion rates."
+        },
+        "instant_setup": {
+          "title": "Fast & Easy Setup",
+          "description": "Launch your smart assistant in 10 minutes without coding — simply upload your Excel spreadsheet, PDF, or product descriptions."
+        }
+      }
+    },
+    "how": {
+      "heading": "How does it work?",
+      "subheading": "Setting up and launching Sotuvchi AI is simple and takes only 3 steps.",
+      "step1": {
+        "title": "Upload your data",
+        "description": "Upload details about your products, prices, and FAQs in Excel, PDF, Word formats, or simply provide your website URL."
+      },
+      "step2": {
+        "title": "Test & tune your AI",
+        "description": "Ask questions to your AI assistant in our built-in simulator, refine responses, and choose the conversation style."
+      },
+      "step3": {
+        "title": "Connect channels",
+        "description": "In a single click, integrate with your Telegram bot, Instagram account, or website and start automated sales."
+      }
+    },
+    "integrations": {
+      "heading": "Integrate with popular platforms",
+      "subheading": "Sotuvchi AI is wherever your customers are. Seamless connection with your favorite social networks and business tools."
+    },
+    "pricing": {
+      "heading": "Pricing built for any scale",
+      "subheading": "Transparent pricing with no hidden fees. Upgrade or downgrade as your business grows.",
+      "monthly": "Monthly",
+      "yearly": "Annually",
+      "discount": "Save 20%",
+      "starter": "Starter",
+      "pro": "Professional",
+      "enterprise": "Enterprise",
+      "most_popular": "Most Popular",
+      "currency": "USD",
+      "per_month": "mo",
+      "cta": "Choose Plan",
+      "features": {
+        "telegram": "Telegram integration",
+        "instagram": "Instagram Direct integration",
+        "web_chat": "Website chat widget",
+        "ai_limit_starter": "1,000 AI conversations / mo",
+        "ai_limit_pro": "10,000 AI conversations / mo",
+        "ai_limit_enterprise": "Unlimited AI conversations",
+        "analytics": "Basic analytics dashboard",
+        "adv_analytics": "Advanced real-time analytics",
+        "crm": "CRM integration (AmoCRM, Bitrix24)",
+        "support_standard": "Email support",
+        "support_priority": "24/7 Priority support & Manager",
+        "fine_tune": "Custom brand tone customization"
+      }
+    },
+    "testimonials": {
+      "heading": "What our customers say",
+      "subheading": "Read experiences of entrepreneurs who automated customer communication and grew their revenue with Sotuvchi AI.",
+      "item1": {
+        "name": "Anvar Alimov",
+        "role": "Fashion Brand Founder",
+        "quote": "Since connecting Sotuvchi AI to our Instagram and Telegram, we converted 85% of night visitors into buyers. Previously, they left before we could reply!"
+      },
+      "item2": {
+        "name": "Madina Rahimova",
+        "role": "Cosmetics Marketing Director",
+        "quote": "Incredible system! We had too many repetitive questions. Now the AI accurately advises on products, shades, and usage. Support load decreased by 70%."
+      },
+      "item3": {
+        "name": "Diyorbek Baxtiyorov",
+        "role": "Electronics Retailer",
+        "quote": "I didn't believe we could set it up in 10 minutes. Just uploaded our Excel price sheet and that's it! The AI answers stock and price questions flawlessly."
+      }
+    },
+    "faq": {
+      "heading": "Frequently Asked Questions",
+      "subheading": "Find answers to the most common questions about how Sotuvchi AI operates.",
+      "q1": "How does Sotuvchi AI work and can it replace a human seller?",
+      "a1": "Sotuvchi AI learns from your product details, descriptions, and FAQs. When a user asks a question, it replies politely and professionally. It automates 80%+ of repetitive questions, and routes complex cases to a human when needed.",
+      "q2": "What data is required to train the AI?",
+      "a2": "Very simple! Upload an Excel, PDF, or Word file containing product names, prices, descriptions, or simply paste your website link. The AI processes it automatically.",
+      "q3": "Does it integrate with our CRM systems?",
+      "a3": "Yes! Sotuvchi AI integrates seamlessly with AmoCRM, Bitrix24, and Google Sheets. Every new lead and order is forwarded immediately.",
+      "q4": "Is there a free trial?",
+      "a4": "Yes! Every new user gets a 14-day fully featured free trial to test the system. No credit card is required to sign up."
+    },
+    "cta": {
+      "heading": "Take your business to the next level",
+      "subheading": "Get your Sotuvchi AI assistant today and never leave a customer message unanswered.",
+      "button": "Start Free Now",
+      "secondary": "Contact Sales",
+      "guarantee": "Try absolutely free for 14 days."
+    },
+    "footer": {
+      "description": "The most advanced artificial intelligence platform to automate sales, improve customer communication, and grow your revenue in Telegram and Instagram.",
+      "product": "Product",
+      "company": "Company",
+      "resources": "Resources",
+      "rights": "© 2026 Sotuvchi AI. All rights reserved.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  }
+}
