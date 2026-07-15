@@ -5,7 +5,7 @@
 
 import React from 'react';
 import { LanguageProvider, useLanguage } from './shared/i18n/LanguageContext';
-import { NeuralBackground } from './features/landing/components/NeuralBackground';
+import { GalaxyBackground } from './features/landing/components/GalaxyBackground';
 import {
   MarketingHeader,
   MarketingFooter,
@@ -32,8 +32,8 @@ function LandingPageContent() {
         overflowX: 'hidden',
       }}
     >
-      {/* Global Neural Network 3D Background */}
-      <NeuralBackground />
+      {/* Global Three.js 3D Galaxy Background */}
+      <GalaxyBackground />
 
       {/* All content above background */}
       <div style={{ position: 'relative', zIndex: 1 }}>

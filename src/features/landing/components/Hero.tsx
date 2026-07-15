@@ -2,7 +2,7 @@ import React from 'react';
 import { useLanguage } from '../../../shared/i18n/LanguageContext';
 import { motion } from 'motion/react';
 import { ArrowRight, Zap, Sparkles, Star, MessageSquareCode, ChevronDown } from 'lucide-react';
-import { Phone3D } from './Phone3D';
+import { PhoneHero } from './PhoneHero';
 
 export const Hero: React.FC = () => {
   const { locale, t } = useLanguage();
@@ -267,7 +267,7 @@ export const Hero: React.FC = () => {
           </motion.div>
         </div>
 
-        {/* RIGHT — 3D Phone */}
+        {/* RIGHT — Real 3D Phone Image */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -279,42 +279,24 @@ export const Hero: React.FC = () => {
             position: 'relative',
           }}
         >
-          {/* Outer glow ring */}
-          <div
-            style={{
-              position: 'absolute',
-              width: '320px',
-              height: '320px',
-              borderRadius: '50%',
-              background: 'radial-gradient(circle, rgba(0,200,255,0.06) 0%, transparent 70%)',
-              filter: 'blur(40px)',
-              pointerEvents: 'none',
-            }}
-          />
+          {/* Outer glow */}
+          <div style={{
+            position: 'absolute',
+            width: '380px', height: '380px', borderRadius: '50%',
+            background: 'radial-gradient(circle, rgba(0,200,255,0.07) 0%, transparent 70%)',
+            filter: 'blur(50px)', pointerEvents: 'none',
+          }} />
+          {/* Decorative orbit rings */}
+          <div style={{
+            position: 'absolute', width: '420px', height: '420px', borderRadius: '50%',
+            border: '1px solid rgba(0,200,255,0.07)', pointerEvents: 'none',
+          }} />
+          <div style={{
+            position: 'absolute', width: '500px', height: '500px', borderRadius: '50%',
+            border: '1px solid rgba(0,200,255,0.035)', pointerEvents: 'none',
+          }} />
 
-          {/* Decorative ring */}
-          <div
-            style={{
-              position: 'absolute',
-              width: '360px',
-              height: '360px',
-              borderRadius: '50%',
-              border: '1px solid rgba(0,200,255,0.06)',
-              pointerEvents: 'none',
-            }}
-          />
-          <div
-            style={{
-              position: 'absolute',
-              width: '440px',
-              height: '440px',
-              borderRadius: '50%',
-              border: '1px solid rgba(0,200,255,0.03)',
-              pointerEvents: 'none',
-            }}
-          />
-
-          <Phone3D />
+          <PhoneHero />
         </motion.div>
       </div>
 
