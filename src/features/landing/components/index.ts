@@ -11,5 +11,3 @@ export { CTASection } from './CTASection';
 export { InteractiveDemo } from './InteractiveDemo';
 export { SectionHeading } from './SectionHeading';
 export { LocaleSwitcher } from './LocaleSwitcher';
-export { NeuralBackground } from './NeuralBackground';
-export { Phone3D } from './Phone3D';

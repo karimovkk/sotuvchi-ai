@@ -5,7 +5,9 @@
 
 import React from 'react';
 import { LanguageProvider, useLanguage } from './shared/i18n/LanguageContext';
-import { GalaxyBackground } from './features/landing/components/GalaxyBackground';
+import { AuroraBackground } from './features/landing/components/AuroraBackground';
+import { PhoneExperienceProvider, usePhone } from './features/landing/components/PhoneExperienceContext';
+import { PhoneStage } from './features/landing/components/PhoneStage';
 import {
   MarketingHeader,
   MarketingFooter,
@@ -21,6 +23,7 @@ import {
 } from './features/landing/components';
 
 function LandingPageContent() {
+  const { desktop } = usePhone();
   return (
     <div
       style={{
@@ -32,8 +35,11 @@ function LandingPageContent() {
         overflowX: 'hidden',
       }}
     >
-      {/* Global Three.js 3D Galaxy Background */}
-      <GalaxyBackground />
+      {/* Global aurora backdrop — calm, smooth, GPU-light */}
+      <AuroraBackground />
+
+      {/* Shared flying phone (desktop) — Hero → Demo choreography */}
+      {desktop && <PhoneStage />}
 
       {/* All content above background */}
       <div style={{ position: 'relative', zIndex: 1 }}>
@@ -59,7 +65,7 @@ function LandingPageContent() {
               position: 'absolute',
               top: '20%', left: '50%', transform: 'translateX(-50%)',
               width: '500px', height: '500px', borderRadius: '50%',
-              background: 'radial-gradient(circle, rgba(0,100,200,0.05) 0%, transparent 70%)',
+              background: 'radial-gradient(circle, rgba(0,100,200,0.025) 0%, transparent 70%)',
               filter: 'blur(80px)', pointerEvents: 'none',
             }} />
             <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 10 }}>
@@ -112,7 +118,9 @@ function LandingPageContent() {
 export default function App() {
   return (
     <LanguageProvider>
-      <LandingPageContent />
+      <PhoneExperienceProvider>
+        <LandingPageContent />
+      </PhoneExperienceProvider>
     </LanguageProvider>
   );
 }

@@ -95,11 +95,11 @@ body {
    GLOW EFFECTS
    ============================================ */
 .glow-cyan {
-  box-shadow: 0 0 30px rgba(0, 200, 255, 0.3), 0 0 80px rgba(0, 200, 255, 0.1);
+  box-shadow: 0 0 20px rgba(0, 200, 255, 0.16), 0 0 50px rgba(0, 200, 255, 0.05);
 }
 
 .glow-text-cyan {
-  text-shadow: 0 0 30px rgba(0, 200, 255, 0.6);
+  text-shadow: 0 0 20px rgba(0, 200, 255, 0.3);
 }
 
 .glow-border {
@@ -233,16 +233,99 @@ body {
 }
 
 /* ============================================
-   PARTICLE / NEURAL CANVAS
+   AURORA BACKGROUND — calm, smooth, GPU-light
    ============================================ */
-.neural-canvas {
+.aurora-bg {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
+  inset: 0;
   z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+  background: radial-gradient(
+    ellipse 120% 80% at 50% -12%,
+    #0a2547 0%,
+    #061a34 32%,
+    #030f22 58%,
+    #01060f 82%,
+    #01040b 100%
+  );
+}
+
+/* Parallax layers — leaned gently toward the cursor (--mx / --my set in JS). */
+.aurora-layer {
+  position: absolute;
+  inset: -25%;
+  will-change: transform;
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.aurora-layer--a { transform: translate3d(calc(var(--mx, 0) * 26px), calc(var(--my, 0) * 26px), 0); }
+.aurora-layer--b { transform: translate3d(calc(var(--mx, 0) * -34px), calc(var(--my, 0) * -20px), 0); }
+.aurora-layer--c { transform: translate3d(calc(var(--mx, 0) * 18px), calc(var(--my, 0) * -28px), 0); }
+
+/* Soft light fields. Only translate is animated (no blur re-raster) → stays smooth. */
+.aurora-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  mix-blend-mode: screen;
+  will-change: transform;
+}
+.aurora-blob--1 {
+  width: 46vw; height: 46vw;
+  top: -8%; left: 6%;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(0, 200, 255, 0.50) 0%, rgba(0, 120, 220, 0.12) 46%, transparent 70%);
+  animation: auroraDrift1 28s ease-in-out infinite;
+}
+.aurora-blob--2 {
+  width: 42vw; height: 42vw;
+  top: 6%; right: 2%;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(0, 100, 255, 0.40) 0%, rgba(0, 60, 170, 0.10) 46%, transparent 70%);
+  animation: auroraDrift2 34s ease-in-out infinite;
+}
+.aurora-blob--3 {
+  width: 54vw; height: 54vw;
+  bottom: -18%; left: 24%;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(0, 229, 255, 0.30) 0%, rgba(0, 90, 160, 0.09) 46%, transparent 70%);
+  animation: auroraDrift3 40s ease-in-out infinite;
+}
+
+@keyframes auroraDrift1 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50%      { transform: translate3d(4vw, 5vh, 0); }
+}
+@keyframes auroraDrift2 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50%      { transform: translate3d(-5vw, 3vh, 0); }
+}
+@keyframes auroraDrift3 {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50%      { transform: translate3d(3vw, -4vh, 0); }
+}
+
+/* Fine film grain — kills gradient banding, adds a premium texture. Static = free. */
+.aurora-noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Gentle edge vignette to focus the eye on the content column. */
+.aurora-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 100% 100% at 50% 38%,
+    transparent 52%, rgba(0, 2, 8, 0.55) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob { animation: none; }
+  .aurora-layer { transition: none; }
 }
 
 /* ============================================
@@ -345,7 +428,7 @@ body {
 }
 
 .btn-neon:hover {
-  box-shadow: 0 0 30px rgba(0, 200, 255, 0.5), 0 10px 40px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 0 18px rgba(0, 200, 255, 0.28), 0 10px 30px rgba(0, 0, 0, 0.35);
   transform: translateY(-2px);
 }
 
@@ -369,8 +452,8 @@ body {
    BADGE PULSE
    ============================================ */
 @keyframes badgePulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 200, 255, 0.4); }
-  50% { box-shadow: 0 0 0 8px rgba(0, 200, 255, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 200, 255, 0.22); }
+  50% { box-shadow: 0 0 0 6px rgba(0, 200, 255, 0); }
 }
 
 .badge-pulse {

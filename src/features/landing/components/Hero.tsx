@@ -2,7 +2,7 @@ import React from 'react';
 import { useLanguage } from '../../../shared/i18n/LanguageContext';
 import { motion } from 'motion/react';
 import { ArrowRight, Zap, Sparkles, Star, MessageSquareCode, ChevronDown } from 'lucide-react';
-import { PhoneHero } from './PhoneHero';
+import { PhoneAnchor } from './PhoneAnchor';
 
 export const Hero: React.FC = () => {
   const { locale, t } = useLanguage();
@@ -19,30 +19,17 @@ export const Hero: React.FC = () => {
         padding: '100px 0 60px',
       }}
     >
-      {/* Background radial glows */}
+      {/* Background radial glow — kept subtle */}
       <div
         style={{
           position: 'absolute',
-          top: '10%',
-          left: '10%',
-          width: '500px',
-          height: '500px',
+          top: '12%',
+          left: '8%',
+          width: '460px',
+          height: '460px',
           borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(0,180,255,0.08) 0%, transparent 70%)',
-          filter: 'blur(60px)',
-          pointerEvents: 'none',
-        }}
-      />
-      <div
-        style={{
-          position: 'absolute',
-          bottom: '10%',
-          right: '5%',
-          width: '400px',
-          height: '400px',
-          borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(0,100,200,0.06) 0%, transparent 70%)',
-          filter: 'blur(80px)',
+          background: 'radial-gradient(circle, rgba(0,180,255,0.035) 0%, transparent 70%)',
+          filter: 'blur(70px)',
           pointerEvents: 'none',
         }}
       />
@@ -56,7 +43,7 @@ export const Hero: React.FC = () => {
           maskImage: 'radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 100%)',
           WebkitMaskImage: 'radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 100%)',
           pointerEvents: 'none',
-          opacity: 0.5,
+          opacity: 0.25,
         }}
       />
 
@@ -252,7 +239,7 @@ export const Hero: React.FC = () => {
                       fontSize: '24px',
                       fontWeight: 900,
                       color: stat.color,
-                      textShadow: `0 0 20px ${stat.color}55`,
+                      textShadow: `0 0 10px ${stat.color}22`,
                       letterSpacing: '-0.5px',
                     }}
                   >
@@ -267,11 +254,8 @@ export const Hero: React.FC = () => {
           </motion.div>
         </div>
 
-        {/* RIGHT — Real 3D Phone Image */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.4, delay: 0.2 }}
+        {/* RIGHT — anchor slot for the shared flying phone (drawn by PhoneStage) */}
+        <div
           style={{
             display: 'flex',
             justifyContent: 'center',
@@ -279,25 +263,8 @@ export const Hero: React.FC = () => {
             position: 'relative',
           }}
         >
-          {/* Outer glow */}
-          <div style={{
-            position: 'absolute',
-            width: '380px', height: '380px', borderRadius: '50%',
-            background: 'radial-gradient(circle, rgba(0,200,255,0.07) 0%, transparent 70%)',
-            filter: 'blur(50px)', pointerEvents: 'none',
-          }} />
-          {/* Decorative orbit rings */}
-          <div style={{
-            position: 'absolute', width: '420px', height: '420px', borderRadius: '50%',
-            border: '1px solid rgba(0,200,255,0.07)', pointerEvents: 'none',
-          }} />
-          <div style={{
-            position: 'absolute', width: '500px', height: '500px', borderRadius: '50%',
-            border: '1px solid rgba(0,200,255,0.035)', pointerEvents: 'none',
-          }} />
-
-          <PhoneHero />
-        </motion.div>
+          <PhoneAnchor place="hero" />
+        </div>
       </div>
 
       {/* Scroll indicator */}
