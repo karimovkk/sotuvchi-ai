@@ -49,6 +49,13 @@ const railBtn = (pos: React.CSSProperties): React.CSSProperties => ({
   ...pos,
 });
 
+/** The chat badge showed the raw enum ('fashion') to every locale — localise it. */
+const BIZ_LABEL: Record<string, Record<string, string>> = {
+  fashion:     { uz: 'Moda',        ru: 'Мода',        en: 'Fashion' },
+  cosmetics:   { uz: 'Kosmetika',   ru: 'Косметика',   en: 'Cosmetics' },
+  electronics: { uz: 'Elektronika', ru: 'Электроника', en: 'Electronics' },
+};
+
 /**
  * PhoneChat — the single shared phone, drawn entirely in CSS (titanium frame,
  * dynamic island, side buttons, glass gloss). The chat is a child of the screen
@@ -99,14 +106,28 @@ export const PhoneChat: React.FC = () => {
             background: 'linear-gradient(180deg, #050e1b 0%, #02060e 100%)',
             display: 'flex', flexDirection: 'column',
           }}>
-            {/* Dynamic island */}
+            {/* Dynamic island — earpiece slit + IR sensor + a real glass front camera */}
             <div style={{
-              position: 'absolute', top: 12, left: '50%', transform: 'translateX(-50%)',
-              width: 102, height: 30, background: '#000', borderRadius: 16, zIndex: 12,
-              display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10,
+              position: 'absolute', top: 11, left: '50%', transform: 'translateX(-50%)',
+              width: 96, height: 28, background: '#000', borderRadius: 14, zIndex: 12,
+              display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 11,
+              boxShadow: 'inset 0 0 1px 0.5px rgba(255,255,255,0.05)',
             }}>
-              <div style={{ width: 7, height: 7, background: '#0c0c0c', borderRadius: '50%' }} />
-              <div style={{ width: 9, height: 9, borderRadius: '50%', background: 'radial-gradient(circle at 40% 40%, #0a3a48, #001016)', border: '1px solid rgba(0,200,255,0.25)' }} />
+              {/* earpiece speaker slit */}
+              <div style={{ width: 22, height: 4, borderRadius: 2, background: 'linear-gradient(180deg, #0a0c0f, #000)', boxShadow: 'inset 0 0.5px 1px rgba(0,0,0,0.9)' }} />
+              {/* IR / proximity sensor */}
+              <div style={{ width: 5, height: 5, borderRadius: '50%', background: 'radial-gradient(circle at 40% 40%, #101a1f, #000 72%)' }} />
+              {/* front camera — dark glass lens with a coating tint and a specular catchlight */}
+              <div style={{
+                width: 12, height: 12, borderRadius: '50%', position: 'relative', flexShrink: 0,
+                background: 'radial-gradient(circle at 35% 30%, #2b3d46 0%, #0a161b 45%, #01070a 100%)',
+                boxShadow: 'inset 0 0 0 1px rgba(130,170,200,0.16), inset 0 -1px 2px rgba(0,0,0,0.8)',
+              }}>
+                {/* aperture */}
+                <div style={{ position: 'absolute', inset: 3, borderRadius: '50%', background: 'radial-gradient(circle at 50% 50%, rgba(0,55,80,0.55), rgba(0,0,0,0.92) 82%)' }} />
+                {/* glass catchlight */}
+                <div style={{ position: 'absolute', top: 2.5, left: 3, width: 2.5, height: 2.5, borderRadius: '50%', background: 'rgba(190,225,255,0.8)' }} />
+              </div>
             </div>
 
             {/* Glass gloss (subtle) */}
@@ -161,7 +182,7 @@ export const PhoneChat: React.FC = () => {
                 border: '1px solid rgba(0,200,255,0.14)', fontSize: 9, color: '#5fd4ff', fontWeight: 700,
                 textTransform: 'uppercase', letterSpacing: 0.4,
               }}>
-                {business}
+                {BIZ_LABEL[business]?.[locale] || BIZ_LABEL[business]?.en || business}
               </span>
             </div>
 
